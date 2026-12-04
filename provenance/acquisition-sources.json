@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "usage": "source_reference_only",
+  "upstream": {
+    "repository": "https://github.com/clockworklabs/BitCraftPublic",
+    "commit": "2b54b028216a4b479997bfbbf9c2b66edec2551c"
+  },
+  "entries": [
+    {
+      "id": "crafting-authoring",
+      "path": "Assets/_Project/Scripts/StaticDataSOs/Tables/Crafting/Crafting.cs",
+      "blob": "a1dc3886d734845be0bb24873fe32969a4f27d25",
+      "kind": "client_code",
+      "facet": "acquisition"
+    },
+    {
+      "id": "loot-authoring",
+      "path": "Assets/_Project/Scripts/StaticDataSOs/Tables/LootTable/LootTable.cs",
+      "blob": "9c16fb33fecf4ea9ccbaa54e91769e5c525b29ee",
+      "kind": "client_code",
+      "facet": "acquisition"
+    },
+    {
+      "id": "quest-stage-authoring",
+      "path": "Assets/_Project/Scripts/StaticDataSOs/Tables/QuestStage/QuestStage.cs",
+      "blob": "5b0dca5aff53a91f158859fd0387fbcc6ff9a6bc",
+      "kind": "client_code",
+      "facet": "acquisition"
+    },
+    {
+      "id": "traveler-trade",
+      "path": "Assets/_Project/Scripts/StaticDataSOs/Tables/TravelerTradeOrder/TravelerTradeOrder.cs",
+      "blob": "62e9b579babae573c7451be934d3fe4edf769267",
+      "kind": "client_code",
+      "facet": "acquisition"
+    }
+  ]
+}
